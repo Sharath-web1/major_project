@@ -1,0 +1,14 @@
+[tune2_vgg16_bb0.15_aug-strong] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.15 aug=strong prep=none
+[tune2_vgg16_bb0.15_aug-strong] ep 01/10 loss 1.347 acc 0.691 | val loss 0.814 acc 0.7568 f1m 0.601 balacc 0.586 | 243s
+[tune2_vgg16_bb0.15_aug-strong] ep 02/10 loss 1.153 acc 0.803 | val loss 0.575 acc 0.8410 f1m 0.650 balacc 0.626 | 172s
+[tune2_vgg16_bb0.15_aug-strong] ep 03/10 loss 1.045 acc 0.849 | val loss 0.586 acc 0.8525 f1m 0.700 balacc 0.772 | 172s
+[tune2_vgg16_bb0.15_aug-strong] ep 04/10 loss 0.989 acc 0.870 | val loss 0.436 acc 0.8896 f1m 0.779 balacc 0.819 | 172s
+[tune2_vgg16_bb0.15_aug-strong] ep 05/10 loss 0.932 acc 0.893 | val loss 0.481 acc 0.8750 f1m 0.770 balacc 0.825 | 172s
+[tune2_vgg16_bb0.15_aug-strong] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.15 aug=strong prep=none
+[tune2_vgg16_bb0.15_aug-strong] RESUMED after epoch 5/10 (best val acc so far 0.8896)
+[tune2_vgg16_bb0.15_aug-strong] ep 06/10 loss 0.867 acc 0.921 | val loss 0.492 acc 0.8950 f1m 0.800 balacc 0.836 | 240s
+[tune2_vgg16_bb0.15_aug-strong] ep 07/10 loss 0.812 acc 0.942 | val loss 0.437 acc 0.9045 f1m 0.872 balacc 0.848 | 156s
+[tune2_vgg16_bb0.15_aug-strong] ep 08/10 loss 0.766 acc 0.964 | val loss 0.444 acc 0.9084 f1m 0.865 balacc 0.833 | 173s
+[tune2_vgg16_bb0.15_aug-strong] ep 09/10 loss 0.741 acc 0.973 | val loss 0.437 acc 0.9111 f1m 0.851 balacc 0.859 | 172s
+[tune2_vgg16_bb0.15_aug-strong] ep 10/10 loss 0.726 acc 0.981 | val loss 0.440 acc 0.9109 f1m 0.864 balacc 0.849 | 172s
+[tune2_vgg16_bb0.15_aug-strong] DONE  train acc 0.9729 | val acc 0.9111 | TEST acc 0.9104 f1m 0.861 auc 0.983 balacc 0.913 | 30.8 min

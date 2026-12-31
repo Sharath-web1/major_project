@@ -1,11 +1,10 @@
-__pycache__/
+﻿__pycache__/
 
 # Training datasets, reports, and experiment outputs
 dataset/
 ds1_cropped/
 project_report_figures/
 report/
-results/
 verified_demo_images/
 zip/
 saved_models/

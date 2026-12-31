@@ -1,0 +1,14 @@
+[efficientnet_b0] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=64 lr=0.001 bb_mult=0.3 aug=basic prep=none
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[efficientnet_b0] ep 01/12 loss 1.355 acc 0.695 | val loss 0.509 acc 0.8669 f1m 0.762 balacc 0.760 | 209s
+[efficientnet_b0] ep 02/12 loss 0.919 acc 0.903 | val loss 0.453 acc 0.8928 f1m 0.782 balacc 0.873 | 47s
+[efficientnet_b0] ep 03/12 loss 0.810 acc 0.946 | val loss 0.503 acc 0.8984 f1m 0.788 balacc 0.871 | 44s
+[efficientnet_b0] ep 04/12 loss 0.759 acc 0.964 | val loss 0.479 acc 0.9116 f1m 0.855 balacc 0.902 | 44s
+[efficientnet_b0] ep 05/12 loss 0.733 acc 0.974 | val loss 0.420 acc 0.9258 f1m 0.877 balacc 0.878 | 44s
+[efficientnet_b0] ep 06/12 loss 0.718 acc 0.982 | val loss 0.440 acc 0.9204 f1m 0.839 balacc 0.844 | 46s
+[efficientnet_b0] ep 07/12 loss 0.699 acc 0.988 | val loss 0.462 acc 0.9194 f1m 0.835 balacc 0.899 | 45s
+[efficientnet_b0] ep 08/12 loss 0.689 acc 0.992 | val loss 0.437 acc 0.9223 f1m 0.861 balacc 0.887 | 46s
+[efficientnet_b0] ep 09/12 loss 0.684 acc 0.992 | val loss 0.441 acc 0.9241 f1m 0.873 balacc 0.873 | 45s
+[efficientnet_b0] ep 10/12 loss 0.680 acc 0.994 | val loss 0.441 acc 0.9243 f1m 0.884 balacc 0.893 | 44s
+[efficientnet_b0] early stop
+[efficientnet_b0] DONE  train acc 0.9904 | val acc 0.9258 | TEST acc 0.9157 f1m 0.904 auc 0.984 balacc 0.922 | 10.2 min

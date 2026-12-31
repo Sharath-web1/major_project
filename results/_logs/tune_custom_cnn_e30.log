@@ -1,0 +1,35 @@
+[tune_custom_cnn_e30] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=128 bs=64 lr=0.002 bb_mult=1.0 aug=basic prep=none
+[tune_custom_cnn_e30] ep 01/30 loss 1.546 acc 0.615 | val loss 0.941 acc 0.6613 f1m 0.266 balacc 0.273 | 75s
+[tune_custom_cnn_e30] ep 02/30 loss 1.487 acc 0.654 | val loss 1.009 acc 0.6266 f1m 0.314 balacc 0.405 | 31s
+[tune_custom_cnn_e30] ep 03/30 loss 1.453 acc 0.665 | val loss 1.053 acc 0.6037 f1m 0.283 balacc 0.286 | 32s
+[tune_custom_cnn_e30] ep 04/30 loss 1.415 acc 0.671 | val loss 1.011 acc 0.6227 f1m 0.390 balacc 0.416 | 31s
+[tune_custom_cnn_e30] ep 05/30 loss 1.383 acc 0.685 | val loss 0.887 acc 0.6637 f1m 0.423 balacc 0.494 | 31s
+[tune_custom_cnn_e30] PAUSED after epoch 5/30 (STOP file found). Continue with --resume.
+[tune_custom_cnn_e30] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=128 bs=64 lr=0.002 bb_mult=1.0 aug=basic prep=none
+[tune_custom_cnn_e30] RESUMED after epoch 5/30 (best val acc so far 0.6637)
+[tune_custom_cnn_e30] ep 06/30 loss 1.331 acc 0.703 | val loss 0.880 acc 0.6581 f1m 0.434 balacc 0.477 | 89s
+[tune_custom_cnn_e30] ep 07/30 loss 1.292 acc 0.721 | val loss 0.859 acc 0.6996 f1m 0.540 balacc 0.729 | 38s
+[tune_custom_cnn_e30] ep 08/30 loss 1.263 acc 0.735 | val loss 0.788 acc 0.7297 f1m 0.529 balacc 0.519 | 38s
+[tune_custom_cnn_e30] ep 09/30 loss 1.229 acc 0.747 | val loss 0.817 acc 0.7331 f1m 0.564 balacc 0.643 | 38s
+[tune_custom_cnn_e30] ep 10/30 loss 1.208 acc 0.755 | val loss 0.852 acc 0.6789 f1m 0.545 balacc 0.691 | 38s
+[tune_custom_cnn_e30] ep 11/30 loss 1.210 acc 0.762 | val loss 0.764 acc 0.7267 f1m 0.601 balacc 0.629 | 39s
+[tune_custom_cnn_e30] ep 12/30 loss 1.182 acc 0.774 | val loss 0.703 acc 0.7668 f1m 0.610 balacc 0.641 | 40s
+[tune_custom_cnn_e30] ep 13/30 loss 1.164 acc 0.776 | val loss 0.667 acc 0.7758 f1m 0.597 balacc 0.560 | 39s
+[tune_custom_cnn_e30] ep 14/30 loss 1.140 acc 0.790 | val loss 0.930 acc 0.6237 f1m 0.534 balacc 0.664 | 39s
+[tune_custom_cnn_e30] ep 15/30 loss 1.129 acc 0.793 | val loss 0.751 acc 0.7487 f1m 0.593 balacc 0.766 | 39s
+[tune_custom_cnn_e30] ep 16/30 loss 1.101 acc 0.807 | val loss 0.717 acc 0.7621 f1m 0.614 balacc 0.759 | 39s
+[tune_custom_cnn_e30] ep 17/30 loss 1.092 acc 0.811 | val loss 0.635 acc 0.7990 f1m 0.664 balacc 0.750 | 39s
+[tune_custom_cnn_e30] ep 18/30 loss 1.063 acc 0.825 | val loss 0.757 acc 0.7441 f1m 0.571 balacc 0.728 | 40s
+[tune_custom_cnn_e30] ep 19/30 loss 1.053 acc 0.827 | val loss 0.639 acc 0.7932 f1m 0.656 balacc 0.712 | 39s
+[tune_custom_cnn_e30] ep 20/30 loss 1.034 acc 0.837 | val loss 0.643 acc 0.8088 f1m 0.663 balacc 0.787 | 39s
+[tune_custom_cnn_e30] ep 21/30 loss 1.020 acc 0.844 | val loss 0.614 acc 0.8208 f1m 0.685 balacc 0.715 | 39s
+[tune_custom_cnn_e30] ep 22/30 loss 1.000 acc 0.851 | val loss 0.582 acc 0.8286 f1m 0.702 balacc 0.752 | 39s
+[tune_custom_cnn_e30] ep 23/30 loss 0.996 acc 0.857 | val loss 0.576 acc 0.8347 f1m 0.720 balacc 0.778 | 38s
+[tune_custom_cnn_e30] ep 24/30 loss 0.976 acc 0.866 | val loss 0.614 acc 0.8234 f1m 0.679 balacc 0.781 | 38s
+[tune_custom_cnn_e30] ep 25/30 loss 0.954 acc 0.874 | val loss 0.593 acc 0.8310 f1m 0.707 balacc 0.815 | 39s
+[tune_custom_cnn_e30] ep 26/30 loss 0.947 acc 0.879 | val loss 0.581 acc 0.8342 f1m 0.707 balacc 0.804 | 38s
+[tune_custom_cnn_e30] ep 27/30 loss 0.937 acc 0.884 | val loss 0.575 acc 0.8437 f1m 0.725 balacc 0.802 | 39s
+[tune_custom_cnn_e30] ep 28/30 loss 0.932 acc 0.884 | val loss 0.575 acc 0.8435 f1m 0.718 balacc 0.800 | 39s
+[tune_custom_cnn_e30] ep 29/30 loss 0.927 acc 0.887 | val loss 0.578 acc 0.8413 f1m 0.719 balacc 0.799 | 39s
+[tune_custom_cnn_e30] ep 30/30 loss 0.928 acc 0.887 | val loss 0.581 acc 0.8398 f1m 0.713 balacc 0.798 | 40s
+[tune_custom_cnn_e30] DONE  train acc 0.9043 | val acc 0.8437 | TEST acc 0.8361 f1m 0.742 auc 0.966 balacc 0.828 | 20.4 min

@@ -1,0 +1,12 @@
+[resnet50] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=48 lr=0.001 bb_mult=0.2 aug=basic prep=none
+[resnet50] ep 01/10 loss 1.296 acc 0.733 | val loss 0.666 acc 0.8110 f1m 0.723 balacc 0.686 | 101s
+[resnet50] ep 02/10 loss 0.944 acc 0.896 | val loss 0.508 acc 0.8747 f1m 0.754 balacc 0.835 | 69s
+[resnet50] ep 03/10 loss 0.853 acc 0.932 | val loss 0.500 acc 0.8835 f1m 0.824 balacc 0.834 | 71s
+[resnet50] ep 04/10 loss 0.799 acc 0.951 | val loss 0.486 acc 0.8930 f1m 0.820 balacc 0.860 | 71s
+[resnet50] ep 05/10 loss 0.768 acc 0.963 | val loss 0.490 acc 0.9048 f1m 0.833 balacc 0.891 | 70s
+[resnet50] ep 06/10 loss 0.732 acc 0.977 | val loss 0.464 acc 0.9096 f1m 0.897 balacc 0.917 | 70s
+[resnet50] ep 07/10 loss 0.710 acc 0.984 | val loss 0.478 acc 0.9153 f1m 0.888 balacc 0.886 | 70s
+[resnet50] ep 08/10 loss 0.697 acc 0.989 | val loss 0.483 acc 0.9136 f1m 0.877 balacc 0.879 | 70s
+[resnet50] ep 09/10 loss 0.690 acc 0.993 | val loss 0.479 acc 0.9121 f1m 0.869 balacc 0.858 | 71s
+[resnet50] ep 10/10 loss 0.689 acc 0.993 | val loss 0.479 acc 0.9148 f1m 0.871 balacc 0.864 | 69s
+[resnet50] DONE  train acc 0.9928 | val acc 0.9153 | TEST acc 0.9243 f1m 0.891 auc 0.985 balacc 0.935 | 12.2 min

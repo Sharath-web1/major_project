@@ -1,0 +1,22 @@
+[custom_cnn] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=128 bs=64 lr=0.002 bb_mult=1.0 aug=basic prep=none
+[custom_cnn] ep 01/20 loss 1.554 acc 0.611 | val loss 0.970 acc 0.6505 f1m 0.290 balacc 0.293 | 87s
+[custom_cnn] ep 02/20 loss 1.503 acc 0.646 | val loss 0.924 acc 0.6562 f1m 0.293 balacc 0.332 | 34s
+[custom_cnn] ep 03/20 loss 1.473 acc 0.659 | val loss 0.981 acc 0.6469 f1m 0.308 balacc 0.303 | 31s
+[custom_cnn] ep 04/20 loss 1.421 acc 0.673 | val loss 0.973 acc 0.6359 f1m 0.340 balacc 0.332 | 31s
+[custom_cnn] ep 05/20 loss 1.373 acc 0.690 | val loss 0.991 acc 0.5841 f1m 0.416 balacc 0.535 | 31s
+[custom_cnn] ep 06/20 loss 1.333 acc 0.704 | val loss 0.834 acc 0.7118 f1m 0.498 balacc 0.563 | 31s
+[custom_cnn] ep 07/20 loss 1.297 acc 0.720 | val loss 0.762 acc 0.7319 f1m 0.464 balacc 0.437 | 31s
+[custom_cnn] ep 08/20 loss 1.266 acc 0.732 | val loss 0.732 acc 0.7316 f1m 0.457 balacc 0.431 | 31s
+[custom_cnn] ep 09/20 loss 1.231 acc 0.752 | val loss 0.913 acc 0.6295 f1m 0.512 balacc 0.701 | 31s
+[custom_cnn] ep 10/20 loss 1.208 acc 0.757 | val loss 0.766 acc 0.7324 f1m 0.580 balacc 0.730 | 31s
+[custom_cnn] ep 11/20 loss 1.177 acc 0.773 | val loss 0.739 acc 0.7475 f1m 0.595 balacc 0.668 | 31s
+[custom_cnn] ep 12/20 loss 1.159 acc 0.784 | val loss 0.681 acc 0.7724 f1m 0.591 balacc 0.650 | 32s
+[custom_cnn] ep 13/20 loss 1.131 acc 0.795 | val loss 0.767 acc 0.7482 f1m 0.589 balacc 0.721 | 31s
+[custom_cnn] ep 14/20 loss 1.108 acc 0.806 | val loss 0.676 acc 0.7788 f1m 0.621 balacc 0.691 | 31s
+[custom_cnn] ep 15/20 loss 1.082 acc 0.813 | val loss 0.655 acc 0.7937 f1m 0.668 balacc 0.755 | 31s
+[custom_cnn] ep 16/20 loss 1.064 acc 0.823 | val loss 0.622 acc 0.8044 f1m 0.679 balacc 0.714 | 31s
+[custom_cnn] ep 17/20 loss 1.042 acc 0.833 | val loss 0.616 acc 0.8110 f1m 0.683 balacc 0.757 | 31s
+[custom_cnn] ep 18/20 loss 1.035 acc 0.837 | val loss 0.619 acc 0.8093 f1m 0.684 balacc 0.787 | 31s
+[custom_cnn] ep 19/20 loss 1.026 acc 0.842 | val loss 0.617 acc 0.8125 f1m 0.681 balacc 0.792 | 31s
+[custom_cnn] ep 20/20 loss 1.013 acc 0.845 | val loss 0.617 acc 0.8127 f1m 0.680 balacc 0.784 | 31s
+[custom_cnn] DONE  train acc 0.8626 | val acc 0.8127 | TEST acc 0.8156 f1m 0.729 auc 0.958 balacc 0.852 | 11.4 min

@@ -1,0 +1,12 @@
+[tune_vgg16_aug-strong] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.05 aug=strong prep=none
+[tune_vgg16_aug-strong] ep 01/10 loss 1.372 acc 0.676 | val loss 0.679 acc 0.8142 f1m 0.616 balacc 0.620 | 182s
+[tune_vgg16_aug-strong] ep 02/10 loss 1.105 acc 0.821 | val loss 0.515 acc 0.8728 f1m 0.742 balacc 0.690 | 131s
+[tune_vgg16_aug-strong] ep 03/10 loss 1.001 acc 0.868 | val loss 0.504 acc 0.8799 f1m 0.783 balacc 0.806 | 132s
+[tune_vgg16_aug-strong] ep 04/10 loss 0.934 acc 0.894 | val loss 0.406 acc 0.9011 f1m 0.821 balacc 0.802 | 132s
+[tune_vgg16_aug-strong] ep 05/10 loss 0.887 acc 0.914 | val loss 0.446 acc 0.8996 f1m 0.813 balacc 0.844 | 132s
+[tune_vgg16_aug-strong] ep 06/10 loss 0.848 acc 0.933 | val loss 0.431 acc 0.9048 f1m 0.820 balacc 0.882 | 132s
+[tune_vgg16_aug-strong] ep 07/10 loss 0.813 acc 0.945 | val loss 0.406 acc 0.9109 f1m 0.870 balacc 0.848 | 132s
+[tune_vgg16_aug-strong] ep 08/10 loss 0.787 acc 0.957 | val loss 0.438 acc 0.9104 f1m 0.883 balacc 0.886 | 132s
+[tune_vgg16_aug-strong] ep 09/10 loss 0.775 acc 0.960 | val loss 0.411 acc 0.9148 f1m 0.881 balacc 0.870 | 132s
+[tune_vgg16_aug-strong] ep 10/10 loss 0.770 acc 0.964 | val loss 0.423 acc 0.9109 f1m 0.890 balacc 0.868 | 132s
+[tune_vgg16_aug-strong] DONE  train acc 0.9742 | val acc 0.9148 | TEST acc 0.9091 f1m 0.864 auc 0.987 balacc 0.918 | 22.9 min

@@ -1,0 +1,14 @@
+[resnet18] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=64 lr=0.001 bb_mult=0.2 aug=basic prep=none
+[resnet18] ep 01/12 loss 1.347 acc 0.686 | val loss 0.591 acc 0.8352 f1m 0.713 balacc 0.690 | 78s
+[resnet18] ep 02/12 loss 1.004 acc 0.867 | val loss 0.638 acc 0.8252 f1m 0.726 balacc 0.821 | 38s
+[resnet18] ep 03/12 loss 0.923 acc 0.903 | val loss 0.477 acc 0.8818 f1m 0.841 balacc 0.876 | 38s
+[resnet18] ep 04/12 loss 0.860 acc 0.927 | val loss 0.539 acc 0.8676 f1m 0.714 balacc 0.872 | 39s
+[resnet18] ep 05/12 loss 0.822 acc 0.941 | val loss 0.499 acc 0.8852 f1m 0.797 balacc 0.884 | 38s
+[resnet18] ep 06/12 loss 0.794 acc 0.953 | val loss 0.480 acc 0.8940 f1m 0.831 balacc 0.864 | 37s
+[resnet18] ep 07/12 loss 0.760 acc 0.964 | val loss 0.459 acc 0.8996 f1m 0.817 balacc 0.878 | 38s
+[resnet18] ep 08/12 loss 0.737 acc 0.973 | val loss 0.437 acc 0.9165 f1m 0.863 balacc 0.913 | 37s
+[resnet18] ep 09/12 loss 0.716 acc 0.981 | val loss 0.446 acc 0.9153 f1m 0.886 balacc 0.891 | 36s
+[resnet18] ep 10/12 loss 0.709 acc 0.985 | val loss 0.447 acc 0.9165 f1m 0.877 balacc 0.895 | 36s
+[resnet18] ep 11/12 loss 0.701 acc 0.988 | val loss 0.445 acc 0.9177 f1m 0.879 balacc 0.893 | 36s
+[resnet18] ep 12/12 loss 0.697 acc 0.989 | val loss 0.453 acc 0.9167 f1m 0.894 balacc 0.899 | 36s
+[resnet18] DONE  train acc 0.9934 | val acc 0.9177 | TEST acc 0.9196 f1m 0.856 auc 0.985 balacc 0.928 | 8.1 min

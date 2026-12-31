@@ -1,0 +1,61 @@
+{
+  "n_crops": 28658,
+  "grouped_split": {
+    "train": {
+      "crack": 10308,
+      "dent": 9206,
+      "scratch": 469,
+      "corrosion": 383,
+      "other": 103
+    },
+    "val": {
+      "crack": 2062,
+      "dent": 1842,
+      "scratch": 94,
+      "corrosion": 77,
+      "other": 20
+    },
+    "test": {
+      "crack": 2061,
+      "dent": 1842,
+      "scratch": 94,
+      "corrosion": 77,
+      "other": 20
+    }
+  },
+  "original_split": {
+    "train": {
+      "crack": 12916,
+      "dent": 11527,
+      "scratch": 574,
+      "corrosion": 486,
+      "other": 120
+    },
+    "valid": {
+      "crack": 728,
+      "dent": 663,
+      "scratch": 51,
+      "corrosion": 28,
+      "other": 16
+    },
+    "test": {
+      "crack": 787,
+      "dent": 700,
+      "scratch": 32,
+      "corrosion": 23,
+      "other": 7
+    }
+  },
+  "original_split_leakage": {
+    "valid": {
+      "crops": 1486,
+      "crops_from_photos_also_in_train": 1078,
+      "pct": 72.5
+    },
+    "test": {
+      "crops": 1549,
+      "crops_from_photos_also_in_train": 1200,
+      "pct": 77.5
+    }
+  }
+}

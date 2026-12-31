@@ -1,0 +1,333 @@
+{
+  "name": "hyb_wd1e-2",
+  "model": "resnet50+inception_v3_frozen",
+  "size": 160,
+  "batch_size": 32,
+  "lr": 0.002,
+  "bb_mult": 0.0,
+  "epochs_run": 10,
+  "epochs_max": 10,
+  "aug": "none",
+  "prep": "none",
+  "dropout": 0.4,
+  "wd": 0.01,
+  "smoothing": 0.05,
+  "cw_power": 0.5,
+  "pretrained": true,
+  "frozen_backbones": true,
+  "params_total_M": 46.343717,
+  "params_trainable_M": 1.050117,
+  "train_time_min": 0.3602298736572266,
+  "feature_extraction_min": 0.831287666161855,
+  "inference_img_per_s": 574.570455903211,
+  "split": "grouped",
+  "train": {
+    "accuracy": 0.9655088182129073,
+    "balanced_accuracy": 0.970022203230706,
+    "precision_macro": 0.9796610199003567,
+    "recall_macro": 0.970022203230706,
+    "f1_macro": 0.9747630186440368,
+    "precision_weighted": 0.9655349793676549,
+    "recall_weighted": 0.9655088182129073,
+    "f1_weighted": 0.9655123592649434,
+    "auc_macro_ovr": 0.9978128601647211,
+    "per_class": {
+      "crack": {
+        "precision": 0.9671589584143023,
+        "recall_class_accuracy": 0.9656577415599534,
+        "f1": 0.9664077669902913,
+        "auc": 0.9947302733327535,
+        "support": 10308
+      },
+      "dent": {
+        "precision": 0.9614843665476577,
+        "recall_class_accuracy": 0.9653486856398001,
+        "f1": 0.9634126510922001,
+        "auc": 0.9948802444985049,
+        "support": 9206
+      },
+      "scratch": {
+        "precision": 0.9913419913419913,
+        "recall_class_accuracy": 0.976545842217484,
+        "f1": 0.9838882921589689,
+        "auc": 0.9999300639658849,
+        "support": 469
+      },
+      "corrosion": {
+        "precision": 0.978319783197832,
+        "recall_class_accuracy": 0.9425587467362925,
+        "f1": 0.9601063829787234,
+        "auc": 0.999523719026463,
+        "support": 383
+      },
+      "other": {
+        "precision": 1.0,
+        "recall_class_accuracy": 1.0,
+        "f1": 1.0,
+        "auc": 1.0,
+        "support": 103
+      }
+    },
+    "confusion_matrix": [
+      [
+        9954,
+        345,
+        2,
+        7,
+        0
+      ],
+      [
+        316,
+        8887,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        9,
+        458,
+        0,
+        0
+      ],
+      [
+        20,
+        2,
+        0,
+        361,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        103
+      ]
+    ]
+  },
+  "val": {
+    "accuracy": 0.8796092796092796,
+    "balanced_accuracy": 0.7391571083053347,
+    "precision_macro": 0.8535118343630499,
+    "recall_macro": 0.7391571083053347,
+    "f1_macro": 0.7849915501050597,
+    "precision_weighted": 0.8806372635014987,
+    "recall_weighted": 0.8796092796092796,
+    "f1_weighted": 0.8786909104625493,
+    "auc_macro_ovr": 0.9633539188479479,
+    "per_class": {
+      "crack": {
+        "precision": 0.8625398270368685,
+        "recall_class_accuracy": 0.9190106692531523,
+        "f1": 0.8898802535806527,
+        "auc": 0.9540119550214858,
+        "support": 2062
+      },
+      "dent": {
+        "precision": 0.9007458405048766,
+        "recall_class_accuracy": 0.8523344191096635,
+        "f1": 0.8758716875871687,
+        "auc": 0.9577031565585371,
+        "support": 1842
+      },
+      "scratch": {
+        "precision": 0.8888888888888888,
+        "recall_class_accuracy": 0.851063829787234,
+        "f1": 0.8695652173913043,
+        "auc": 0.9952777763006057,
+        "support": 94
+      },
+      "corrosion": {
+        "precision": 0.9230769230769231,
+        "recall_class_accuracy": 0.6233766233766234,
+        "f1": 0.7441860465116279,
+        "auc": 0.9867705713897849,
+        "support": 77
+      },
+      "other": {
+        "precision": 0.6923076923076923,
+        "recall_class_accuracy": 0.45,
+        "f1": 0.5454545454545454,
+        "auc": 0.9230061349693252,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        1895,
+        158,
+        2,
+        3,
+        4
+      ],
+      [
+        265,
+        1570,
+        6,
+        1,
+        0
+      ],
+      [
+        6,
+        8,
+        80,
+        0,
+        0
+      ],
+      [
+        22,
+        5,
+        2,
+        48,
+        0
+      ],
+      [
+        9,
+        2,
+        0,
+        0,
+        9
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.8593063019052272,
+    "balanced_accuracy": 0.7664176520255663,
+    "precision_macro": 0.8753387207172223,
+    "recall_macro": 0.7664176520255663,
+    "f1_macro": 0.8094808976404299,
+    "precision_weighted": 0.8596472214298112,
+    "recall_weighted": 0.8593063019052272,
+    "f1_weighted": 0.8587560011062524,
+    "auc_macro_ovr": 0.9707646918285064,
+    "per_class": {
+      "crack": {
+        "precision": 0.8703155818540433,
+        "recall_class_accuracy": 0.856380397865114,
+        "f1": 0.863291758376131,
+        "auc": 0.9358283613917187,
+        "support": 2061
+      },
+      "dent": {
+        "precision": 0.8460325801366264,
+        "recall_class_accuracy": 0.8740499457111836,
+        "f1": 0.8598130841121495,
+        "auc": 0.9434504351783817,
+        "support": 1842
+      },
+      "scratch": {
+        "precision": 0.8854166666666666,
+        "recall_class_accuracy": 0.9042553191489362,
+        "f1": 0.8947368421052632,
+        "auc": 0.9917632978723403,
+        "support": 94
+      },
+      "corrosion": {
+        "precision": 0.8518518518518519,
+        "recall_class_accuracy": 0.5974025974025974,
+        "f1": 0.7022900763358778,
+        "auc": 0.9863405203211029,
+        "support": 77
+      },
+      "other": {
+        "precision": 0.9230769230769231,
+        "recall_class_accuracy": 0.6,
+        "f1": 0.7272727272727273,
+        "auc": 0.9964408443789887,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        1765,
+        279,
+        11,
+        5,
+        1
+      ],
+      [
+        229,
+        1610,
+        0,
+        3,
+        0
+      ],
+      [
+        3,
+        6,
+        85,
+        0,
+        0
+      ],
+      [
+        24,
+        7,
+        0,
+        46,
+        0
+      ],
+      [
+        7,
+        1,
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "checkpoint": "C:\\Users\\Sharath GN\\AppData\\Local\\aircraft_defect\\checkpoints\\hyb_wd1e-2.pt",
+  "checkpoint_MB": 4.202875,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.259784962995953,
+      "val_acc": 0.764102564102564
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1755661150119623,
+      "val_acc": 0.8380952380952381
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0952112828813374,
+      "val_acc": 0.8512820512820513
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0424041110097508,
+      "val_acc": 0.8463980463980464
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9952352444592927,
+      "val_acc": 0.8700854700854701
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9533636892911738,
+      "val_acc": 0.8759462759462759
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9238576965564055,
+      "val_acc": 0.8761904761904762
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.8984718086536759,
+      "val_acc": 0.8732600732600733
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.8827311676640767,
+      "val_acc": 0.8796092796092796
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.8753288733114151,
+      "val_acc": 0.8793650793650793
+    }
+  ]
+}

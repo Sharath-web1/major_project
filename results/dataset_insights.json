@@ -1,0 +1,68 @@
+{
+  "class_counts": {
+    "crack": 14431,
+    "dent": 12890,
+    "scratch": 657,
+    "corrosion": 537,
+    "other": 143
+  },
+  "imbalance_ratio_max_to_min": 100.9,
+  "majority_two_classes_pct": 95.3,
+  "boxes_per_image_mean": 2.14,
+  "images_with_labels": 13368,
+  "versions_per_source_photo_train_mean": 3.12,
+  "unique_source_photos": 4151,
+  "box_area_fraction_median": {
+    "crack": 0.0186,
+    "dent": 0.0137,
+    "scratch": 0.0191,
+    "corrosion": 0.0412,
+    "other": 0.0869
+  },
+  "crop_pixels_median_wxh": {
+    "crack": "94x89",
+    "dent": "73x78",
+    "scratch": "89x87",
+    "corrosion": "137x123",
+    "other": "181x161"
+  },
+  "original_split_leakage": {
+    "valid": {
+      "crops": 1486,
+      "crops_from_photos_also_in_train": 1078,
+      "pct": 72.5
+    },
+    "test": {
+      "crops": 1549,
+      "crops_from_photos_also_in_train": 1200,
+      "pct": 77.5
+    }
+  },
+  "source": {
+    "name": "Aircraft Surface Defect Detection v3 (Roboflow Universe, user 'maradys-project')",
+    "license": "CC BY 4.0",
+    "images": 13436,
+    "annotation_format": "YOLOv8 bounding boxes",
+    "classes": [
+      "crack",
+      "dent",
+      "scratch",
+      "corrosion",
+      "other"
+    ],
+    "export_date": "2025-11-13",
+    "roboflow_preprocessing": [
+      "auto-orient (strip EXIF)",
+      "resize 640x640 (stretch)",
+      "auto-contrast via adaptive equalization"
+    ],
+    "roboflow_augmentation": [
+      "horizontal flip 50%",
+      "90\u00b0 rotation (none/cw/ccw/180)",
+      "rotation -15..+15\u00b0",
+      "brightness -15..+15%",
+      "gaussian blur 0..2.5px",
+      "2 augmented versions per source image"
+    ]
+  }
+}

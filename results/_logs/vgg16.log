@@ -1,0 +1,12 @@
+[vgg16] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.05 aug=basic prep=none
+[vgg16] ep 01/10 loss 1.329 acc 0.711 | val loss 0.632 acc 0.8452 f1m 0.659 balacc 0.666 | 195s
+[vgg16] ep 02/10 loss 1.040 acc 0.854 | val loss 0.555 acc 0.8567 f1m 0.709 balacc 0.867 | 137s
+[vgg16] ep 03/10 loss 0.933 acc 0.901 | val loss 0.451 acc 0.8838 f1m 0.797 balacc 0.735 | 138s
+[vgg16] ep 04/10 loss 0.869 acc 0.926 | val loss 0.480 acc 0.8794 f1m 0.797 balacc 0.852 | 137s
+[vgg16] ep 05/10 loss 0.829 acc 0.943 | val loss 0.455 acc 0.9004 f1m 0.861 balacc 0.848 | 137s
+[vgg16] ep 06/10 loss 0.789 acc 0.957 | val loss 0.456 acc 0.9004 f1m 0.857 balacc 0.829 | 135s
+[vgg16] ep 07/10 loss 0.759 acc 0.970 | val loss 0.421 acc 0.9106 f1m 0.867 balacc 0.856 | 136s
+[vgg16] ep 08/10 loss 0.742 acc 0.977 | val loss 0.445 acc 0.9072 f1m 0.863 balacc 0.842 | 135s
+[vgg16] ep 09/10 loss 0.727 acc 0.982 | val loss 0.443 acc 0.9079 f1m 0.865 balacc 0.847 | 136s
+[vgg16] ep 10/10 loss 0.722 acc 0.985 | val loss 0.443 acc 0.9087 f1m 0.865 balacc 0.847 | 135s
+[vgg16] DONE  train acc 0.9804 | val acc 0.9106 | TEST acc 0.9077 f1m 0.847 auc 0.984 balacc 0.909 | 24.9 min

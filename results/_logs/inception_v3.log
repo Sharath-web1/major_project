@@ -1,0 +1,12 @@
+[inception_v3] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=48 lr=0.001 bb_mult=0.2 aug=basic prep=none
+[inception_v3] ep 01/10 loss 1.363 acc 0.696 | val loss 0.614 acc 0.8425 f1m 0.688 balacc 0.661 | 112s
+[inception_v3] ep 02/10 loss 1.009 acc 0.877 | val loss 0.543 acc 0.8562 f1m 0.705 balacc 0.827 | 59s
+[inception_v3] ep 03/10 loss 0.924 acc 0.912 | val loss 0.490 acc 0.8908 f1m 0.809 balacc 0.806 | 59s
+[inception_v3] ep 04/10 loss 0.845 acc 0.936 | val loss 0.485 acc 0.8950 f1m 0.788 balacc 0.856 | 59s
+[inception_v3] ep 05/10 loss 0.806 acc 0.951 | val loss 0.477 acc 0.8965 f1m 0.804 balacc 0.881 | 59s
+[inception_v3] ep 06/10 loss 0.768 acc 0.967 | val loss 0.496 acc 0.9070 f1m 0.882 balacc 0.916 | 58s
+[inception_v3] ep 07/10 loss 0.735 acc 0.976 | val loss 0.483 acc 0.9109 f1m 0.873 balacc 0.912 | 57s
+[inception_v3] ep 08/10 loss 0.710 acc 0.986 | val loss 0.464 acc 0.9136 f1m 0.897 balacc 0.894 | 59s
+[inception_v3] ep 09/10 loss 0.697 acc 0.990 | val loss 0.441 acc 0.9189 f1m 0.896 balacc 0.893 | 58s
+[inception_v3] ep 10/10 loss 0.697 acc 0.989 | val loss 0.445 acc 0.9194 f1m 0.904 balacc 0.913 | 57s
+[inception_v3] DONE  train acc 0.9948 | val acc 0.9194 | TEST acc 0.9240 f1m 0.901 auc 0.987 balacc 0.945 | 10.8 min

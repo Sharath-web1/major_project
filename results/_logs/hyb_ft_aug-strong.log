@@ -1,0 +1,14 @@
+[hyb_ft_aug-strong] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.1 aug=strong prep=none
+[hyb_ft_aug-strong] ep 01/10 loss 1.335 acc 0.710 | val loss 0.637 acc 0.8503 f1m 0.731 balacc 0.708 | 192s
+[hyb_ft_aug-strong] ep 02/10 loss 1.006 acc 0.870 | val loss 0.477 acc 0.8835 f1m 0.798 balacc 0.796 | 140s
+[hyb_ft_aug-strong] ep 03/10 loss 0.908 acc 0.909 | val loss 0.457 acc 0.9004 f1m 0.849 balacc 0.851 | 140s
+[hyb_ft_aug-strong] ep 04/10 loss 0.843 acc 0.936 | val loss 0.458 acc 0.9038 f1m 0.832 balacc 0.883 | 139s
+[hyb_ft_aug-strong] ep 05/10 loss 0.804 acc 0.948 | val loss 0.410 acc 0.9175 f1m 0.879 balacc 0.904 | 140s
+[hyb_ft_aug-strong] ep 06/10 loss 0.769 acc 0.961 | val loss 0.414 acc 0.9194 f1m 0.895 balacc 0.909 | 139s
+[hyb_ft_aug-strong] ep 07/10 loss 0.749 acc 0.970 | val loss 0.427 acc 0.9158 f1m 0.876 balacc 0.903 | 139s
+[hyb_ft_aug-strong] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.1 aug=strong prep=none
+[hyb_ft_aug-strong] RESUMED after epoch 7/10 (best val acc so far 0.9194)
+[hyb_ft_aug-strong] ep 08/10 loss 0.728 acc 0.977 | val loss 0.390 acc 0.9223 f1m 0.887 balacc 0.896 | 192s
+[hyb_ft_aug-strong] ep 09/10 loss 0.703 acc 0.987 | val loss 0.421 acc 0.9238 f1m 0.899 balacc 0.900 | 177s
+[hyb_ft_aug-strong] ep 10/10 loss 0.696 acc 0.992 | val loss 0.420 acc 0.9238 f1m 0.885 balacc 0.893 | 198s
+[hyb_ft_aug-strong] DONE  train acc 0.9922 | val acc 0.9238 | TEST acc 0.9301 f1m 0.921 auc 0.990 balacc 0.924 | 26.8 min

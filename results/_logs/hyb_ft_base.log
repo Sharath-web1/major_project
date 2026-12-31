@@ -1,0 +1,17 @@
+[hyb_ft_base] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.1 aug=basic prep=none
+[hyb_ft_base] ep 01/10 loss 1.292 acc 0.741 | val loss 0.559 acc 0.8657 f1m 0.769 balacc 0.725 | 189s
+[hyb_ft_base] train=20469 val=4095 test=4094 class counts=[10308, 9206, 469, 383, 103]  size=160 bs=32 lr=0.001 bb_mult=0.1 aug=basic prep=none
+[hyb_ft_base] RESUMED after epoch 1/10 (best val acc so far 0.8657)
+[hyb_ft_base] ep 02/10 loss 0.906 acc 0.915 | val loss 0.531 acc 0.8830 f1m 0.832 balacc 0.804 | 190s
+[hyb_ft_base] ep 03/10 loss 0.881 acc 0.926 | val loss 0.446 acc 0.9006 f1m 0.829 balacc 0.906 | 133s
+[hyb_ft_base] ep 04/10 loss 0.821 acc 0.949 | val loss 0.490 acc 0.8965 f1m 0.836 balacc 0.798 | 134s
+[hyb_ft_base] ep 05/10 loss 0.778 acc 0.963 | val loss 0.435 acc 0.9057 f1m 0.854 balacc 0.876 | 134s
+[hyb_ft_base] ep 06/10 loss 0.743 acc 0.976 | val loss 0.480 acc 0.9096 f1m 0.846 balacc 0.903 | 134s
+[hyb_ft_base] ep 07/10 loss 0.729 acc 0.980 | val loss 0.461 acc 0.9131 f1m 0.873 balacc 0.852 | 133s
+[hyb_ft_base] GPU 75 C > 74 C - cooling
+[hyb_ft_base] ep 08/10 loss 0.708 acc 0.987 | val loss 0.445 acc 0.9201 f1m 0.864 balacc 0.872 | 133s
+[hyb_ft_base] ep 09/10 loss 0.700 acc 0.990 | val loss 0.458 acc 0.9219 f1m 0.892 balacc 0.901 | 134s
+[hyb_ft_base] GPU 75 C > 74 C - cooling
+[hyb_ft_base] ep 10/10 loss 0.697 acc 0.992 | val loss 0.465 acc 0.9160 f1m 0.888 balacc 0.869 | 134s
+[hyb_ft_base] GPU 75 C > 74 C - cooling
+[hyb_ft_base] DONE  train acc 0.9962 | val acc 0.9219 | TEST acc 0.9284 f1m 0.903 auc 0.988 balacc 0.933 | 24.4 min
