@@ -9,7 +9,6 @@ verified_demo_images/
 zip/
 saved_models/
 weights/
-yolov8n.pt
 pill/report/
 pill/results/
 
