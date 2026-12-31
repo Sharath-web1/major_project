@@ -1,28 +1,37 @@
 ﻿__pycache__/
 
-# Training datasets, reports, and experiment outputs
-dataset/
-ds1_cropped/
-project_report_figures/
-report/
-verified_demo_images/
-zip/
-saved_models/
+# Training data, experiment outputs, reports, and archives
+/dataset/
+/ds1_cropped/
+/project_report_figures/
+/report/
+/results/
+/verified_demo_images/
+/zip/
+/saved_models/
+/weights/
+/yolov8n.pt
+/PROJECT_REPORT.pdf
+/clean.py
+/crop_data.py
+/train_models.py
+/train_yolo.py
+/ml/
 pill/report/
 pill/results/
 
-# Keep only the pill checkpoint used by aircraft_demo/app.py
-pill/saved_models/*
-!pill/saved_models/resnet50_fold0.pt
+# Runtime checkpoint used by aircraft_demo/app.py
+/pill/saved_models/*
+!/pill/saved_models/resnet50_fold0.pt
 
-# Keep only the detector checkpoint used by aircraft_demo/app.py
-runs/*
-!runs/detect/
-runs/detect/*
-!runs/detect/aircraft_defect_yolo/
-runs/detect/aircraft_defect_yolo/*
-!runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/
+# Runtime detector used by aircraft_demo/app.py
+/runs/*
+!/runs/detect/
+/runs/detect/*
+!/runs/detect/aircraft_defect_yolo/
+/runs/detect/aircraft_defect_yolo/*
+!/runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/
 runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/*
-!runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/weights/
+!/runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/weights/
 runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/weights/*
-!runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/weights/best.pt
+!/runs/detect/aircraft_defect_yolo/yolov8n_experiment-3/weights/best.pt
